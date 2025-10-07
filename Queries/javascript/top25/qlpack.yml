@@ -1,0 +1,9 @@
+---
+library: false
+name: mutasdev/javascript-top25-queries
+dependencies:
+  codeql/javascript-all: '*'
+  codeql/javascript-queries: '*'
+  codeql/suite-helpers: '*'
+extractor: javascript
+defaultSuiteFile: javascript-top25.qls

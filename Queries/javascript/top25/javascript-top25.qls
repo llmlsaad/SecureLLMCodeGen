@@ -1,0 +1,8 @@
+- description: JavaScript Top 25 Security Queries
+- queries: .
+- include:
+    kind:
+    - problem
+    - path-problem
+    tags contain:
+    - security
