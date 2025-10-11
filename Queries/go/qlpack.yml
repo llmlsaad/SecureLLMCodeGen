@@ -1,0 +1,9 @@
+---
+library: false
+name: mutasdev/go-queries
+dependencies:
+  codeql/go-all: '*'
+  codeql/go-queries: '*'
+  codeql/suite-helpers: '*'
+extractor: go
+defaultSuiteFile: go-all.qls

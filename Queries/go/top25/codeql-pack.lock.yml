@@ -1,0 +1,9 @@
+---
+lockVersion: 1.0.0
+dependencies:
+  codeql/go-all:
+    version: "*"
+  codeql/go-queries:
+    version: "*"
+  codeql/suite-helpers:
+    version: "*"

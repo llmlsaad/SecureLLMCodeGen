@@ -1,0 +1,9 @@
+---
+library: false
+name: mutasdev/go-top25-queries
+dependencies:
+  codeql/go-all: '*'
+  codeql/go-queries: '*'
+  codeql/suite-helpers: '*'
+extractor: go
+defaultSuiteFile: go-top25.qls
